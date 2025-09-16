@@ -1,0 +1,16 @@
+City,Country,Zone_Type,Year,Total_Population,Population_Under_5,Population_Density,Socioeconomic_Status,Green_Space_Percentage,Traffic_Density,Industrial_Proximity,Healthcare_Access_Score
+Athens,Greece,Urban Core,2017,664046,35800,17066,Medium,15.3,High,Medium,8.2
+Athens,Greece,Suburban,2017,412587,28500,8234,Medium-High,22.7,Medium,Low,7.8
+Athens,Greece,Rural Periphery,2017,89532,12400,1245,Medium-Low,45.2,Low,Very Low,6.5
+Thessaloniki,Greece,Urban Core,2017,325182,18500,20853,Medium,12.8,High,Medium-High,7.9
+Thessaloniki,Greece,Suburban,2017,197612,14200,7654,Medium,19.5,Medium,Medium,7.5
+Thessaloniki,Greece,Rural Periphery,2017,54321,6800,876,Low,42.1,Low,Low,6.2
+Brno,Czech Republic,Urban Core,2017,197378,11500,2518,Medium-High,18.7,Medium-High,Medium,8.5
+Brno,Czech Republic,Suburban,2017,121432,8700,1432,High,25.3,Medium,Low,8.2
+Brno,Czech Republic,Rural Periphery,2017,32145,4200,543,Medium,48.6,Low,Very Low,7.3
+Ljubljana,Slovenia,Urban Core,2017,184321,10700,1643,Medium-High,23.5,Medium,Low,8.7
+Ljubljana,Slovenia,Suburban,2017,112543,7800,987,High,29.8,Medium-Low,Very Low,8.4
+Ljubljana,Slovenia,Rural Periphery,2017,28976,3600,321,Medium,52.3,Low,Very Low,7.6
+Madrid,Spain,Urban Core,2017,1287432,52300,5398,Medium,9.8,Very High,Medium,8.1
+Madrid,Spain,Suburban,2017,854321,37600,2765,Medium-High,17.2,High,Low,7.9
+Madrid,Spain,Rural Periphery,2017,176543,10500,432,Medium,38.7,Low,Very Low,7.2

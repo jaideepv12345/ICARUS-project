@@ -1,0 +1,51 @@
+City,Country,Age_Group,Year,Season,Population,Respiratory_Cases,Asthma_Cases,Pneumonia_Cases,Bronchitis_Cases,Hospitalization_Rate,Mortality_Rate,PM25_Exposure_Level,Risk_Zone_Classification
+Athens,Greece,0-1,2017,Winter,12500,1875,625,750,500,15.0,0.8,High,High Risk
+Athens,Greece,1-2,2017,Winter,13200,1716,660,594,462,13.0,0.6,High,High Risk
+Athens,Greece,2-3,2017,Winter,14100,1551,564,564,423,11.0,0.5,High,High Risk
+Athens,Greece,3-4,2017,Winter,14800,1332,444,444,444,9.0,0.4,High,Medium Risk
+Athens,Greece,4-5,2017,Winter,15200,1216,456,380,380,8.0,0.3,High,Medium Risk
+Athens,Greece,0-1,2017,Summer,12700,1143,508,381,254,9.0,0.5,Medium,Medium Risk
+Athens,Greece,1-2,2017,Summer,13400,1072,469,335,268,8.0,0.4,Medium,Medium Risk
+Athens,Greece,2-3,2017,Summer,14300,1001,429,286,286,7.0,0.3,Medium,Medium Risk
+Athens,Greece,3-4,2017,Summer,15000,900,375,300,225,6.0,0.2,Medium,Low Risk
+Athens,Greece,4-5,2017,Summer,15400,770,308,231,231,5.0,0.2,Medium,Low Risk
+Thessaloniki,Greece,0-1,2017,Winter,8500,1360,510,595,255,16.0,0.9,High,High Risk
+Thessaloniki,Greece,1-2,2017,Winter,9100,1365,546,546,273,15.0,0.7,High,High Risk
+Thessaloniki,Greece,2-3,2017,Winter,9800,1274,490,490,294,13.0,0.6,High,High Risk
+Thessaloniki,Greece,3-4,2017,Winter,10200,1122,408,408,306,11.0,0.5,High,Medium Risk
+Thessaloniki,Greece,4-5,2017,Winter,10500,1050,420,315,315,10.0,0.4,High,Medium Risk
+Thessaloniki,Greece,0-1,2017,Summer,8700,870,348,348,174,10.0,0.6,Medium,Medium Risk
+Thessaloniki,Greece,1-2,2017,Summer,9300,837,372,279,186,9.0,0.5,Medium,Medium Risk
+Thessaloniki,Greece,2-3,2017,Summer,10000,800,320,240,240,8.0,0.4,Medium,Medium Risk
+Thessaloniki,Greece,3-4,2017,Summer,10400,728,312,208,208,7.0,0.3,Medium,Low Risk
+Thessaloniki,Greece,4-5,2017,Summer,10700,642,214,214,214,6.0,0.3,Medium,Low Risk
+Brno,Czech Republic,0-1,2017,Winter,5200,884,312,364,208,17.0,1.0,High,High Risk
+Brno,Czech Republic,1-2,2017,Winter,5500,880,330,330,220,16.0,0.8,High,High Risk
+Brno,Czech Republic,2-3,2017,Winter,5900,826,295,295,236,14.0,0.7,High,High Risk
+Brno,Czech Republic,3-4,2017,Winter,6200,744,248,248,248,12.0,0.6,High,Medium Risk
+Brno,Czech Republic,4-5,2017,Winter,6400,704,256,224,224,11.0,0.5,High,Medium Risk
+Brno,Czech Republic,0-1,2017,Summer,5300,583,212,212,159,11.0,0.7,Medium,Medium Risk
+Brno,Czech Republic,1-2,2017,Summer,5600,560,224,168,168,10.0,0.6,Medium,Medium Risk
+Brno,Czech Republic,2-3,2017,Summer,6000,540,210,180,150,9.0,0.5,Medium,Medium Risk
+Brno,Czech Republic,3-4,2017,Summer,6300,504,189,189,126,8.0,0.4,Medium,Low Risk
+Brno,Czech Republic,4-5,2017,Summer,6500,455,130,130,195,7.0,0.4,Medium,Low Risk
+Ljubljana,Slovenia,0-1,2017,Winter,4800,816,288,336,192,17.0,1.0,High,High Risk
+Ljubljana,Slovenia,1-2,2017,Winter,5100,816,306,306,204,16.0,0.8,High,High Risk
+Ljubljana,Slovenia,2-3,2017,Winter,5500,770,275,275,220,14.0,0.7,High,High Risk
+Ljubljana,Slovenia,3-4,2017,Winter,5800,696,232,232,232,12.0,0.6,High,Medium Risk
+Ljubljana,Slovenia,4-5,2017,Winter,6000,660,240,210,210,11.0,0.5,High,Medium Risk
+Ljubljana,Slovenia,0-1,2017,Summer,4900,539,196,196,147,11.0,0.7,Medium,Medium Risk
+Ljubljana,Slovenia,1-2,2017,Summer,5200,520,208,156,156,10.0,0.6,Medium,Medium Risk
+Ljubljana,Slovenia,2-3,2017,Summer,5600,504,196,168,140,9.0,0.5,Medium,Medium Risk
+Ljubljana,Slovenia,3-4,2017,Summer,5900,472,177,177,118,8.0,0.4,Medium,Low Risk
+Ljubljana,Slovenia,4-5,2017,Summer,6100,427,122,122,183,7.0,0.4,Medium,Low Risk
+Madrid,Spain,0-1,2017,Winter,18500,2775,925,1110,740,15.0,0.8,High,High Risk
+Madrid,Spain,1-2,2017,Winter,19200,2496,960,864,672,13.0,0.6,High,High Risk
+Madrid,Spain,2-3,2017,Winter,20100,2211,804,804,603,11.0,0.5,High,High Risk
+Madrid,Spain,3-4,2017,Winter,20800,1872,624,624,624,9.0,0.4,High,Medium Risk
+Madrid,Spain,4-5,2017,Winter,21200,1696,636,530,530,8.0,0.3,High,Medium Risk
+Madrid,Spain,0-1,2017,Summer,18700,1683,748,561,374,9.0,0.5,Medium,Medium Risk
+Madrid,Spain,1-2,2017,Summer,19400,1552,679,485,388,8.0,0.4,Medium,Medium Risk
+Madrid,Spain,2-3,2017,Summer,20300,1421,609,406,406,7.0,0.3,Medium,Medium Risk
+Madrid,Spain,3-4,2017,Summer,21000,1260,525,420,315,6.0,0.2,Medium,Low Risk
+Madrid,Spain,4-5,2017,Summer,21400,1070,428,321,321,5.0,0.2,Medium,Low Risk

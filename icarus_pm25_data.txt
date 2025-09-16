@@ -1,0 +1,100 @@
+well as a number of factors as the landscape, the climatic and meteorological conditions (Farao et al., 2014). The critical review and metaanalysis of PM source apportionment studies in Europe given by Belis
+et al., 2013 resulted in six major source categories for PM, that comprise
+almost all individual sources apportioned in Europe: atmospheric formation of secondary inorganic aerosol, trafﬁc, re-suspension of
+crustal/mineral dust, biomass burning, (industrial) point sources, and
+sea/road salt. As also reported, from a total of 20 European countries,
+about 67% of the studies were conducted at urban background sites,
+out of which 7% located in suburban and residential areas. The remaining part was carried out at source-oriented sites (trafﬁc, industrial, or
+harbor emissions) (18%), rural background sites (13%), and remote
+sites (4%). Although studies for source apportionment are rapidly
+spreading globally revealing both PM local and regional origin, the comparability of results among the different sampling sites is often hampered by different sampling frameworks, analytical procedures or
+modeling approaches.
+Therefore, there is a need for harmonized SA outcomes from multicity studies (different types of sites, regions and landscapes) which
+are still limited. Representatively, in the frame of APICE project, a
+PM2.5 chemical composition data base collected from ﬁve Mediterranean port cities was created (Salameh et al., 2015) and subsequently
+used by different receptor and source-oriented models, with the scope
+of distinguishing the main pollution sources affecting near-port areas
+(Pey et al., 2013; Bove et al., 2014; Pérez et al., 2016; Saraga et al.,
+2019). In the frame of the AIRUSE LIFE+ project (Amato et al., 2016),
+a harmonized source apportionment aimed to characterize the similarities and heterogeneities in PM sources and contributions across Southern Europe. Speciﬁcally for Athens and Thessaloniki, Greece, the long
+term evolution of sources has been documented (Diapouli et al.,
+2017). In Joaquin Project (Mooibroek et al., 2016), PM10 sources were
+investigated, at four urban background sites and an industrial site in
+North West Europe using a harmonized approach for aerosol sampling,
+laboratory analyses and statistical data processing.
+In the frame of ICARUS EU2020 project (‘Integrated Climate forcing
+and Air pollution Reduction in Urban Systems’), a comprehensive database including PM2.5 concentration and chemical composition from
+three sites (trafﬁc, urban background and rural) of ﬁve European cities
+
+(Athens, Brno, Ljubljana, Madrid and Thessaloniki) during two seasons
+was created. The common and synchronous sampling and analysis procedure offered the prospect of a harmonized source apportionment
+approach, with the scope of identifying the similarities and differences
+of PM2.5 key-source chemical ﬁngerprints across the cities and sampling
+sites. This paper presents an overview of Positive Matrix Factorization
+(PMFv.5) model results, focusing on dominant sources investigation
+while examining their statistical robustness and representativeness:
+trafﬁc exhaust and trafﬁc non-exhaust, biomass burning, fuel oil combustion, soil dust, sea-salt, secondary aerosol. In the majority of the
+cases, trafﬁc, biomass burning, fuel oil combustion and sea salt sources
+revealed a clear dependence on the wind direction. The proﬁles similarity test indicated that fuel oil combustion, trafﬁc non-exhausts and soil
+dust source proﬁles are considered as dissimilar while biomass burning,
+sea salt and trafﬁc exhaust can be characterized as relatively homogenous. Only secondary aerosol sources have been found to be characterized by similar proﬁles.
+In view of the fact that there is need of targeting on speciﬁc pollution
+sources, it is anticipated that this study signiﬁcantly contributes to the
+literature, especially to the ﬁeld of the receptor/PMF modeling as well
+as the key-source chemical ﬁngerprints identiﬁcation and quantiﬁcation in different types of areas.
+2. Methods and materials
+2.1. Field sites description, PM sampling and chemical analysis
+Intensive PM2.5 sampling campaigns were carried out at three sites
+(trafﬁc, urban background, rural) of ﬁve European cities: Athens and
+Thessaloniki (Greece), Brno (Czech Republic), Ljubljana (Slovenia) and
+Madrid (Spain). The sampling sites selection was based on i) the features characterizing each surrounding area as trafﬁc, urban background
+and rural and ii) the existing national air quality network stations. The
+sites' characteristics are shown in Table 1 and a map of the sites is
+given in Supplementary material.
+Each PM2.5 sampling campaign was performed during two distinct
+time periods: during winter and summer 2017 whereas a total number
+of 60 samples were collected per site. For the needs of the campaign, a
+common protocol was developed for all cities deﬁning the methodology
+for the sampling procedure (ﬁlter preparation/weighing/storage/transport), the calculation of the PM mass concentration as well as the ﬁlter
+preparation (cutting) for the chemical analysis. For PM2.5 sampling,
+47 mm TissueQuartz 25000QAO PALL membrane ﬁlters (PALL) were
+used. This type of ﬁlters, used in both low (2.3 m3/h) and high
+(30 m3/h) volume samplers (Derenda, Leckel, Digitel), is appropriate
+for all the targeted chemical analysis (OC/EC, ions, PAHs and heavy
+metals). The determination of the PM mass was conducted in accordance to EN 12341:2014.
+After PM mass concentration determination, a quarter (1/4) of the ﬁlter was used for OC/EC analysis, another quarter (1/4) for ions and half
+ﬁlter for elements and then for PAHs. In particular, PM2.5 samples were
+analyzed for 28 PAHs (naphthalene, acenaphthylene, acenaphthene,
+ﬂuorene, phenanthrene, anthracene, ﬂuoranthene, pyrene, benzo(a)anthracene, chrysene, benzo(b)ﬂuoranthene, benzo(k)ﬂuoranthene,
+benzo(a)pyrene, indeno(123 cd)pyrene, dibenzo(ah)anthracen, benzo
+(ghi)perylene, retene, benzo(b)ﬂuorene, benzo-naphtho-thiophene,
+benzo(ghi)ﬂuoranthene, cyclopenta(cd)pyrene, triphenylene, benzo(j)
+ﬂuoranthene, benzo(e)pyrene, perylene, dibenzo(ac)anthracene,
+anthanthrene, coronene), 24 trace elements (Mg, Si, S, Cl, K, Ca, Ti, V,
+
+D. Saraga et al. / Science of the Total Environment 751 (2021) 141855
+
+3
+
+Table 1
+Characteristics of the sampling sites.
+City
+
+Site (TRF: trafﬁc;
+URBB: urban
+background; RUR:
+rural)
+
+Coordinates
+
+Trafﬁc intensity
+at the in-front
+road
+
+Distance from
+Frequent transit of
+high trafﬁc
+heavy road
+avenue/highway vehicles
+
+Industrial

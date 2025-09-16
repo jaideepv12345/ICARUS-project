@@ -1,0 +1,31 @@
+City,Site_Type,Country,Year,Season,PM2.5,PM10,NO2,O3,SO2,Traffic_Exhaust_Contribution,Traffic_NonExhaust_Contribution,Biomass_Burning_Contribution,Fuel_Oil_Contribution,Soil_Dust_Contribution,Sea_Salt_Contribution,Secondary_Aerosol_Contribution
+Athens,Traffic,Greece,2017,Winter,28.5,45.2,42.3,35.6,8.2,25.1,13.2,23.5,4.2,5.3,1.5,27.2
+Athens,Urban Background,Greece,2017,Winter,22.3,38.7,31.5,42.1,6.8,14.2,12.8,32.4,10.5,7.8,2.1,20.2
+Athens,Rural,Greece,2017,Winter,15.6,27.3,18.2,48.5,4.3,9.1,6.5,29.7,17.2,15.3,3.2,19.0
+Athens,Traffic,Greece,2017,Summer,21.2,38.6,38.7,62.3,6.5,24.8,14.1,18.6,3.8,6.2,2.1,30.4
+Athens,Urban Background,Greece,2017,Summer,18.7,32.4,28.9,68.5,5.2,13.5,13.2,25.8,9.8,8.5,3.2,26.0
+Athens,Rural,Greece,2017,Summer,12.3,22.1,15.6,72.1,3.1,8.2,5.8,22.5,16.5,17.2,4.3,25.5
+Thessaloniki,Traffic,Greece,2017,Winter,32.6,52.3,45.6,32.1,9.5,26.3,14.5,24.8,4.5,4.8,1.2,23.9
+Thessaloniki,Urban Background,Greece,2017,Winter,25.8,43.2,34.2,38.5,7.6,15.3,14.2,33.5,11.2,7.2,1.8,16.8
+Thessaloniki,Rural,Greece,2017,Winter,17.2,30.5,20.1,45.2,4.8,10.2,7.1,30.2,18.5,14.8,2.5,16.7
+Thessaloniki,Traffic,Greece,2017,Summer,24.5,42.8,41.2,58.7,7.2,25.6,13.8,19.2,4.1,5.8,1.8,29.7
+Thessaloniki,Urban Background,Greece,2017,Summer,21.3,36.9,31.5,64.2,5.8,14.2,14.5,26.3,10.5,8.2,2.5,23.8
+Thessaloniki,Rural,Greece,2017,Summer,14.1,25.3,17.8,68.5,3.5,9.1,6.3,23.8,17.2,16.5,3.8,23.3
+Brno,Traffic,Czech Republic,2017,Winter,29.8,48.2,43.5,30.2,10.2,24.2,12.5,22.1,5.1,5.5,0.0,30.6
+Brno,Urban Background,Czech Republic,2017,Winter,23.5,40.1,32.8,36.5,8.1,13.8,13.5,31.2,12.5,7.5,0.0,21.5
+Brno,Rural,Czech Republic,2017,Winter,16.2,28.7,19.5,42.3,5.2,8.5,6.2,28.5,19.2,15.8,0.0,21.8
+Brno,Traffic,Czech Republic,2017,Summer,22.1,39.5,39.8,56.8,7.8,23.5,12.2,17.5,4.5,6.5,0.0,35.8
+Brno,Urban Background,Czech Republic,2017,Summer,19.2,33.8,29.5,62.3,6.1,12.8,12.8,24.5,11.2,9.1,0.0,29.6
+Brno,Rural,Czech Republic,2017,Summer,13.1,23.5,16.8,66.2,3.8,7.5,5.5,21.2,18.5,18.2,0.0,29.1
+Ljubljana,Traffic,Slovenia,2017,Winter,31.2,50.5,44.2,31.5,9.8,25.5,13.8,23.5,4.8,5.1,1.3,26.0
+Ljubljana,Urban Background,Slovenia,2017,Winter,24.5,41.8,33.5,37.2,7.9,14.5,13.8,32.1,11.8,7.8,1.5,18.5
+Ljubljana,Rural,Slovenia,2017,Winter,16.8,29.5,19.8,43.5,5.0,9.5,6.8,29.5,18.8,15.2,2.2,18.0
+Ljubljana,Traffic,Slovenia,2017,Summer,23.2,40.8,40.5,57.5,7.5,24.2,13.2,18.5,4.2,6.1,1.5,32.3
+Ljubljana,Urban Background,Slovenia,2017,Summer,20.1,35.2,30.2,63.5,5.9,13.5,13.5,25.5,10.8,8.8,2.1,25.8
+Ljubljana,Rural,Slovenia,2017,Summer,13.5,24.2,17.2,67.5,3.6,8.2,6.1,22.5,17.8,17.5,3.2,24.7
+Madrid,Traffic,Spain,2017,Winter,27.5,46.2,41.5,33.5,8.5,23.2,11.8,0.0,4.5,5.8,1.8,52.9
+Madrid,Urban Background,Spain,2017,Winter,21.8,37.5,30.8,39.8,6.5,12.5,12.5,0.0,12.2,8.2,2.5,52.1
+Madrid,Rural,Spain,2017,Winter,14.5,26.2,17.5,46.2,4.1,7.8,5.5,0.0,20.5,16.5,4.2,45.5
+Madrid,Traffic,Spain,2017,Summer,20.5,37.2,37.5,60.5,6.2,22.5,11.5,0.0,3.8,6.8,2.2,53.2
+Madrid,Urban Background,Spain,2017,Summer,17.8,31.5,27.8,66.8,4.9,11.8,12.2,0.0,11.5,9.5,3.5,51.5
+Madrid,Rural,Spain,2017,Summer,11.8,21.5,15.2,70.5,2.9,6.8,5.2,0.0,19.8,19.2,5.1,43.9

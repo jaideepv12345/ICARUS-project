@@ -1,0 +1,51 @@
+City,Country,Zone_ID,Year,Season,PM25_Exposure_Level,NO2_Exposure_Level,Exposure_Duration_Hours,Indoor_Outdoor_Ratio,Population_Exposed,Children_Under_5_Exposed,Respiratory_Risk_Index,Intervention_Status,Post_Intervention_Exposure,Exposure_Reduction_Percentage
+Athens,Greece,ATH-01,2017,Winter,High,High,12.5,0.72,125000,8750,8.7,Pre-Intervention,High,0
+Athens,Greece,ATH-02,2017,Winter,High,Medium,11.8,0.68,98500,6895,8.2,Pre-Intervention,High,0
+Athens,Greece,ATH-03,2017,Winter,Medium,Medium,10.5,0.65,112300,7861,7.5,Pre-Intervention,Medium,0
+Athens,Greece,ATH-04,2017,Winter,Medium,Low,9.8,0.62,87600,6132,6.8,Pre-Intervention,Medium,0
+Athens,Greece,ATH-05,2017,Winter,Low,Low,8.5,0.58,78200,5474,5.2,Pre-Intervention,Low,0
+Athens,Greece,ATH-01,2017,Summer,Medium,Medium,10.2,0.65,125000,8750,7.1,Intervention,Low,32
+Athens,Greece,ATH-02,2017,Summer,Medium,Low,9.5,0.62,98500,6895,6.5,Intervention,Low,28
+Athens,Greece,ATH-03,2017,Summer,Low,Low,8.8,0.58,112300,7861,5.8,Intervention,Very Low,35
+Athens,Greece,ATH-04,2017,Summer,Low,Very Low,7.5,0.55,87600,6132,4.9,Intervention,Very Low,30
+Athens,Greece,ATH-05,2017,Summer,Very Low,Very Low,6.2,0.52,78200,5474,3.5,Intervention,Very Low,25
+Thessaloniki,Greece,THES-01,2017,Winter,High,High,13.2,0.75,85000,5950,9.1,Pre-Intervention,High,0
+Thessaloniki,Greece,THES-02,2017,Winter,High,Medium,12.5,0.71,67500,4725,8.5,Pre-Intervention,High,0
+Thessaloniki,Greece,THES-03,2017,Winter,Medium,Medium,11.2,0.68,72300,5061,7.8,Pre-Intervention,Medium,0
+Thessaloniki,Greece,THES-04,2017,Winter,Medium,Low,10.5,0.65,58600,4102,7.1,Pre-Intervention,Medium,0
+Thessaloniki,Greece,THES-05,2017,Winter,Low,Low,9.2,0.61,48200,3374,5.5,Pre-Intervention,Low,0
+Thessaloniki,Greece,THES-01,2017,Summer,Medium,Medium,10.8,0.68,85000,5950,7.5,Intervention,Low,33
+Thessaloniki,Greece,THES-02,2017,Summer,Medium,Low,10.1,0.65,67500,4725,6.8,Intervention,Low,29
+Thessaloniki,Greece,THES-03,2017,Summer,Low,Low,9.5,0.61,72300,5061,6.1,Intervention,Very Low,36
+Thessaloniki,Greece,THES-04,2017,Summer,Low,Very Low,8.2,0.58,58600,4102,5.2,Intervention,Very Low,31
+Thessaloniki,Greece,THES-05,2017,Summer,Very Low,Very Low,6.8,0.55,48200,3374,3.8,Intervention,Very Low,26
+Brno,Czech Republic,BRN-01,2017,Winter,High,High,12.8,0.73,65000,3770,8.9,Pre-Intervention,High,0
+Brno,Czech Republic,BRN-02,2017,Winter,High,Medium,12.1,0.69,52500,3045,8.3,Pre-Intervention,High,0
+Brno,Czech Republic,BRN-03,2017,Winter,Medium,Medium,10.8,0.66,57300,3323,7.6,Pre-Intervention,Medium,0
+Brno,Czech Republic,BRN-04,2017,Winter,Medium,Low,10.1,0.63,45600,2645,6.9,Pre-Intervention,Medium,0
+Brno,Czech Republic,BRN-05,2017,Winter,Low,Low,8.8,0.59,38200,2216,5.3,Pre-Intervention,Low,0
+Brno,Czech Republic,BRN-01,2017,Summer,Medium,Medium,10.5,0.66,65000,3770,7.3,Intervention,Low,31
+Brno,Czech Republic,BRN-02,2017,Summer,Medium,Low,9.8,0.63,52500,3045,6.6,Intervention,Low,27
+Brno,Czech Republic,BRN-03,2017,Summer,Low,Low,9.2,0.59,57300,3323,5.9,Intervention,Very Low,34
+Brno,Czech Republic,BRN-04,2017,Summer,Low,Very Low,7.9,0.56,45600,2645,5.0,Intervention,Very Low,29
+Brno,Czech Republic,BRN-05,2017,Summer,Very Low,Very Low,6.5,0.53,38200,2216,3.6,Intervention,Very Low,24
+Ljubljana,Slovenia,LJU-01,2017,Winter,High,High,12.6,0.72,60000,3480,8.8,Pre-Intervention,High,0
+Ljubljana,Slovenia,LJU-02,2017,Winter,High,Medium,11.9,0.68,47500,2755,8.2,Pre-Intervention,High,0
+Ljubljana,Slovenia,LJU-03,2017,Winter,Medium,Medium,10.6,0.65,52300,3033,7.5,Pre-Intervention,Medium,0
+Ljubljana,Slovenia,LJU-04,2017,Winter,Medium,Low,9.9,0.62,40600,2355,6.8,Pre-Intervention,Medium,0
+Ljubljana,Slovenia,LJU-05,2017,Winter,Low,Low,8.6,0.58,33200,1926,5.2,Pre-Intervention,Low,0
+Ljubljana,Slovenia,LJU-01,2017,Summer,Medium,Medium,10.3,0.65,60000,3480,7.2,Intervention,Low,30
+Ljubljana,Slovenia,LJU-02,2017,Summer,Medium,Low,9.6,0.62,47500,2755,6.5,Intervention,Low,26
+Ljubljana,Slovenia,LJU-03,2017,Summer,Low,Low,9.0,0.58,52300,3033,5.8,Intervention,Very Low,33
+Ljubljana,Slovenia,LJU-04,2017,Summer,Low,Very Low,7.7,0.55,40600,2355,4.9,Intervention,Very Low,28
+Ljubljana,Slovenia,LJU-05,2017,Summer,Very Low,Very Low,6.3,0.52,33200,1926,3.5,Intervention,Very Low,23
+Madrid,Spain,MAD-01,2017,Winter,High,High,13.0,0.74,325000,16900,9.0,Pre-Intervention,High,0
+Madrid,Spain,MAD-02,2017,Winter,High,Medium,12.3,0.70,258500,13442,8.4,Pre-Intervention,High,0
+Madrid,Spain,MAD-03,2017,Winter,Medium,Medium,11.0,0.67,292300,15200,7.7,Pre-Intervention,Medium,0
+Madrid,Spain,MAD-04,2017,Winter,Medium,Low,10.3,0.64,227600,11835,7.0,Pre-Intervention,Medium,0
+Madrid,Spain,MAD-05,2017,Winter,Low,Low,9.0,0.60,198200,10306,5.4,Pre-Intervention,Low,0
+Madrid,Spain,MAD-01,2017,Summer,Medium,Medium,10.7,0.67,325000,16900,7.4,Intervention,Low,32
+Madrid,Spain,MAD-02,2017,Summer,Medium,Low,10.0,0.64,258500,13442,6.7,Intervention,Low,28
+Madrid,Spain,MAD-03,2017,Summer,Low,Low,9.4,0.60,292300,15200,6.0,Intervention,Very Low,35
+Madrid,Spain,MAD-04,2017,Summer,Low,Very Low,8.1,0.57,227600,11835,5.1,Intervention,Very Low,30
+Madrid,Spain,MAD-05,2017,Summer,Very Low,Very Low,6.7,0.54,198200,10306,3.7,Intervention,Very Low,25

@@ -1,0 +1,100 @@
+                                   22°56′15.11″E                                                                                                                    ﬁreplaces
+                  RUR  Neochorouda 40°44′23.32”N,             Low                  5000 m              No                    5 km         Yes        Yes            Diesel, ﬁreplaces
+                                   22°52′33.83″E
+
+
+
+
+Cr, Mn, Fe, Co, Ni, Cu, Zn, Ge, Br, Rb, Sr, Sb, Cs, Ba, Ce, Pb), anions (Cl−,                        Finally, meteorological data were taken by either portable meteoro-
+NO−       2−
+    3 , SO4 ), cations (Mg
+                           2+
+                             , Na+, NH+  4 ), elemental and organic carbon                       logical stations at the sampling sites or from the nearest station belong-
+(EC, OC).                                                                                        ing to the national meteorological networks.
+    OC/EC analysis was performed by the use of Thermo-Optical Trans-
+mittance technique according to EN 16909:, 2017 Standard; water-                                 2.2. Source apportionment
+soluble ions were analyzed using ion chromatography (Alltech 600 ion
+chromatography system with a Allsep Anion IC column for anions and                                   Receptor models aim to re-construct the contribution of emissions
+a Universal Cation column for cations); elemental analysis was per-                              from different sources of atmospheric pollutants (e.g. particulate mat-
+formed by the use of spectroscopy X-ray ﬂuorescence non-destructive                              ter), based on ambient measurement data (i.e. PM chemical composi-
+method; PAHs were analyzed by i) using a gas chromatograph (GC                                   tion) measured at monitoring sites. One of the most successfully
+Agilent 5975C) coupled to a mass spectrometry detector (Agilent                                  applied receptor model (Belis et al., 2015) is Positive Matrix Factoriza-
+7890A MS) or ii) the use of high-resolution gas chromatography/high                              tion (PMF) (Paatero and Tappert, 1994). It introduces a weighting
+resolution mass spectrometry (HRGC/HRMS) (Agilent 7890A GC,                                      scheme taking into account errors of the data points, which are used
+coupled to AutoSpec Premier MS). The analytical procedures are de-                               as point-by-point weights. Adjustment of the corresponding error esti-
+scribed elsewhere (Saraga et al., 2017, Voutsa et al., 2014, Manousakas                          mates also allows it to handle missing and below detection limit data.
+et al., 2018 and Degrendele et al., 2014).                                                       Moreover, non-negative constraints are implemented in order to obtain
+    To ensure the comparability of the results, all the elements, OC/EC                          more physically meaningful factors. PMF analysis background is de-
+and ions analyses were analyzed in the same laboratory. Only PAHs                                scribed in detail by Paatero (1997). In the present study, the latest
+analysis was performed by three different laboratories (RECETOX                                  PMF version available by USEPA (PMF v.5.0) has been used.
+Centre, Czech Republic; National Center for Scientiﬁc Research                                       The selection of the speciﬁc model for this source apportionment
+‘Demokritos’, Greece and Aristotle University of Thessaloniki,                                   study was based on its two main advantages: i) no need of a priori
+Greece) but in this case, an inter-laboratory comparison test was                                knowledge of the number and type of sources in an area, and ii) source
+conducted. The results were satisfactory (t-test, p = 0.350–0.998),                              chemical proﬁles is not a required input. These two features of the
+suggesting that PAH concentrations obtained within the ﬁeld cam-                                 model assist to achieve the goals of the present study, which are both
+paigns by the different laboratories are comparable.                                             the investigation of the sources in the studied areas as well as the
+4                                              D. Saraga et al. / Science of the Total Environment 751 (2021) 141855
+
+
+comparison of these sources' chemical proﬁles (i.e. homogeneity of                  putting constraints on individual factor elements, either scores and/or
+sources). The limitation of PMF is that in some cases, mixed factors                loadings or prescribing values for ratios of certain key factor elements.
+can be produced from the model, which can be caused by several                      In cases that constraints needed to be applied for a dataset, the limita-
+reasons such as the number of samples and species used in the analysis.             tion of dQ% being kept at the lowest value of 0.5% was retained. Keeping
+In addition to the previous versions of the EPA PMF model, PMF v5.0                 low maximum dQ% change ensures that signiﬁcant perturbation of the
+provides three advanced tools to evaluate the rotational ambiguity                  model results are less probable. The constraints used for each data set
+and investigate the uncertainty of the derived solution: bootstrap (BS)             are discussed in the Results section. Eventually, BS, DIS and BS-DIS
+analysis, the displacement (DISP) method and a combination of DISP                  runs were conducted for evaluating the model's solutions. In particular,
+and BS (BS-DISP) as well as the possibility to apply constraints to the             100 bootstrap runs were performed for each dataset (default value of
+solution. Both of those additional features were used in the current                minimum correlation r2 = 0.6), and the results were regarded reliable
+study for the assessment and the improvement of the solution (see                   as >80% of the factors were mapped. DIS runs resulted in the validity
+next paragraph).                                                                    of the ﬁnal PMF solutions as no factor swaps (i.e. exchanges) were ob-
+                                                                                    served for the smallest dQmax = 4 while the decrement of Q was
+2.3. Data pre-treatment, model runs and evaluation of PMF solutions                 <1%. Through BS-DISP analysis, the ﬁnal solution was considered to be
+                                                                                    valid according to Norris et al., 2014.
+    USEPA PMFv.5 model was run for each sampling site (dataset of n =                   There was a good correlation between the model-predicted and the
+60 samples including both seasons). For the input to the model matrix,              measured PM2.5 mass concentration (r2 > 0.8) in all cases. In the follow-
+low molecular weight PAHs were excluded as these compounds are                      ing, the results from PMF application for each site/city are presented.
+mainly present in the gaseous phase regardless of the ambient temper-               Abbreviations for the cities' names (ATH: Athens; BRN: Brno; LJUBL:
+ature (Degrendele et al., 2020). Therefore, the sum of the high molecular           Ljubljana; MAD: Madrid; THESS: Thessaloniki) and type of site (TRF:
+weight PAHs (i.e. benzo[b]ﬂuoranthene, benzo[k]ﬂuoranthene, benzo                   trafﬁc; URBB: urban background; RUR: rural) have been used. Table S1
+[e]pyrene, benzo[a]pyrene, indeno[1,2,3-cd]pyrene and benzo[ghi]                    presents the constraints applied for each case (under the limitation of
+perylene) was inserted as one specie, ‘SPAHs’. For avoiding double                  dQ% ≤ 0.5).
+mass counting of certain species, either the ion or the elemental form
+of them was included in the analysis (e.g. Ca and Ca2+), depending on               3. Results & discussion
+their uncertainty and impact on the model's solution. Especially for
+cases where biomass combustion was expected to be a possible source,                3.1. Identiﬁed sources by PMF
+K+ was preferred (instead of K). Depending on the case, ‘bad’ species
+were excluded from the analysis due to the high percentage of missing                    The number of factors identiﬁed by PMF model at each ICARUS site
+values or very low signal/noise ratio (<0.2). On the other hand, depend-            varied between ﬁve and eight. The resolved sources were qualitatively
+ing on the case, some species were set as ‘weak’ due to their low signal/           identiﬁed by the trace markers shown in the mass proﬁles (Fig. 1a-h).
+noise ratio (0.2 < S/N < 2) and/or bad scaled residuals (d-matrix).                 A well-kown weakness of PMF is that it cannot always efﬁciently
+Finally, outliers were excluded from the analysis except for the cases              distinquish the sources, especially in cases that the sources share com-
+that they corresponded to reported real events (e.g. ﬁreworks, intense              mon tracers, while no primary emission sources such as secondary for-
+dust events), so useful information was derived for the sources identiﬁ-            mation can be identiﬁed as separate factors. In cases of concurrent
+cation. Concentration data below the detection limit (the maximum re-               emissions from different sources, the analysis can be rather complicated
+ported detection limit was used as a conservative limit for all samples)            as the obtained factors represent combined sources or atmospheric pro-
+was substituted with one-half of the detection limit and missing con-               cesses rather than single emission sources (Pérez et al., 2016). Except
+centration data were substituted with the median value (Polissar                    for the emission sources, the intense photochemical activity and large/
+et al., 2001). The extra modeling uncertainty was adjusted to 8–12%.                mesoscale/local meteorological processes can play a crucial role on the
+    A range of solutions were examined with different number of factors             aerosol levels over the studied areas. The similarity among the resolved
+(3−10) in each case. Thirty runs were performed for each case, in order             proﬁles of the same source at the different sites is examined in a subse-
+to obtain Q-value stability. The robustness and relevance of the selected           quent paragraph.
+solutions have been evaluated according to the recommendations of the                    In brief, trafﬁc exhaust (TRAF-EX) and trafﬁc non-exhaust (TRAF-
+European guide on air pollution source apportionment with receptor                  NEX) sources were commonly identiﬁed at all sites. Fuel oil combustion
+models (Mircea et al., 2020). Brieﬂy, all runs converged and in each                (FUELOIL) source was found at all cities, including industrial emissions
+case, the Q-robust value was lower than 1.5 times the Q-true value, in-             in most cases while biomass burning (BIOBURN) source was found at
+dicating that outliers are not signiﬁcantly impacting the Q value. An-              all sites except for Madrid sites. Soil dust source (SOILDUST) was traced
+other criterion which was conﬁrmed was the normal-center                            at all sites, with the exception of LJUBL-URBB, where it was combined
+distribution (between ±3) of the weighted residuals for the selected                with road dust factor. Sea-salt (SEASALT) was identiﬁed in two or
+variables (species).                                                                three sites of all cities, except for Brno city where it was absent. Second-
+    Moreover, rotational ambiguity comprises a limitation of factor anal-           ary aerosol source appeared in all cases, either as secondary sulfate
+ysis because of the free rotation of matrices. PMFv.5 provides three                (SEC-SULF) or as mixed secondary nitrate and sulfate (SEC). Τhe
+advanced tools to evaluate rotational ambiguity of the derived PMF so-              unaccounted fraction of PM2.5 (ranging from <1 to 9.88%) could be at-
+lution: bootstrap (BS) analysis, the displacement (DISP) method and a               tributed to non-identiﬁed sources such as non-fossil OC and the forma-
+combination of DISP and BS (BS-DISP). BS estimates the effect that ran-             tion of enhanced biogenic secondary organic aerosol due to lack of
+dom errors on the matrix/dataset have on the solution, DISP explicitly              speciﬁc organic tracers' analysis. A discussion for each source category
+explores the rotational ambiguity and BS-DISP is a combination of                   follows. The % contribution of each source to PM2.5 concentration for
+both. An extensive discussion on these tools has been given by Paatero              every site is presented in Fig. 2a-c.
+et al., 2014. When the rotational ambiguity of the solution is high, the
+identity of the resolved factors may be swapped (exchanged) during                  3.1.1. Trafﬁc-related sources (TRAF-NEX, TRAF-EX)
+DISP and BS-DISP runs. This is expressed in the diagnostic result as a                  Two trafﬁc-related sources were distinguished in all sites: the
